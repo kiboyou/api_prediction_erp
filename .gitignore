@@ -1,3 +1,24 @@
 __pycache__/
 models/
 .vscode
+# --- standard ---
+node_modules/
+.venv/
+venv/
+env/
+*.pyc
+.next/
+dist/
+build/
+out/
+target/
+.env
+.env.*
+!.env.example
+.DS_Store
+.idea/
+*.log
+~$*
+.ipynb_checkpoints/
+.pytest_cache/
+mlruns/
